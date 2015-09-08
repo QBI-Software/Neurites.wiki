@@ -6,7 +6,7 @@
 ## Instructions for installation:
 1.	Download latest code from github:
 * In a terminal window (eg. Mac Xterm), create a directory then type:
-* (({git clone https://github.com/QBI-Software/Neurites.git}))
+* `git clone https://github.com/QBI-Software/Neurites.git`
 * NB If git is not installed, go to https://git-scm.com/downloads 
 * Refresh (at a later date) with > git pull
 2.	In Matlab, open directory and select ‘NeuritesApp.m’.  Either type filename in console window or select ‘Run’ from the Editor tab.  If not in current directory, Matlab allows you to change to that directory.  Output from the program can be monitored here.
