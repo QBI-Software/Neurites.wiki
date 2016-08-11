@@ -53,9 +53,9 @@ There are two applications available: Select either "Synapse Analyser" or "Annul
   1. If known, can enter values for Scale, ShiftX and ShiftY in ‘Configuration panel’ then click "Register CSV"
 1. Save the configuration files with ‘Save Config’ – this is saved in the same directory as "neurites_annulus_config.csv" data and will be reloaded when the csv files are loaded.  
 1. Check the centroid values are correct with "Show Centroid" - if not, use "Change Centroid" then "Save Config"
-1. Setup an annulus in two ways:
+1. Setup the annulus (requires centroid position being set first):
   1. Add Outer and Inner diameters in configuration panel (if not populated)
-  1. Move annulus to required position then Double-click on annulus to save (repeat for inner annulus)
+  1. Move annulus to required position (if necessary) then Double-click on annulus to save (repeat for inner annulus)
   1. Annulus is saved as a mask as "neurites_annulus.tif" - this can be reused with "File->Load Mask"
 1. Click on "Run Analysis" to run through complete analysis
   1. If only one segment is required, enter midline and length of arc (both in degrees) and select "Single Run"
