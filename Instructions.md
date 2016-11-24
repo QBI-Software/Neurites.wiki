@@ -9,6 +9,7 @@
 * `git clone https://github.com/QBI-Software/Neurites.git`
 * NB If git is not installed, go to https://git-scm.com/downloads 
 * Refresh (at a later date) with > git pull
+
 In Matlab,
 2.	Open directory and select ‘NeuritesApp.m’.  
 3.      Select "Editor" tab then select ‘Run’ from the Editor tab.  If not in current directory, select option to change to that directory.  
