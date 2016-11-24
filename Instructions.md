@@ -11,9 +11,9 @@
 * Refresh (at a later date) with > git pull
 
 In Matlab,
-2.	Open directory and select ‘NeuritesApp.m’.  
-3.      Select "Editor" tab then select ‘Run’ from the Editor tab.  If not in current directory, select option to change to that directory.  
-4.      Output from the program can be monitored in the console window (recommended).
+1. Open directory and select ‘NeuritesApp.m’.  
+1. Select "Editor" tab then select ‘Run’ from the Editor tab.  If not in current directory, select option to change to that directory.  
+1. Output from the program can be monitored in the console window (recommended).
 
 There are two applications available: Select either "Synapse Analyser" or "Annulus Analyser".
 
